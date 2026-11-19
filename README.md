@@ -2,7 +2,7 @@
 
 Lista de la compra familiar compartida en tiempo real, con el catálogo y los precios de Mercadona actualizados solos cada semana.
 
-**App:** https://carlosdarko.github.io/mercafamily/
+**App:** https://laiaxarau.github.io/mercafamily/
 
 <p>
   <img src='docs/capturas/buscar.png' width='190' alt='Buscador con productos de Mercadona, foto y precio mientras se escribe aceite'>
